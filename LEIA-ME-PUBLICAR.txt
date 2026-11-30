@@ -1,0 +1,14 @@
+LEIA-ME — PUBLICAR ESTE PACOTE
+
+index.html está na RAIZ do ZIP. Extrair para uma pasta nova e enviar para a raiz pública
+do domínio TODOS os ficheiros e pastas ao lado de index.html (HTML, style.css, script.js,
+robots.txt, sitemap.xml, favicon.*, apple-touch-icon.png e images/).
+Não criar uma pasta extra como "Compro discos Vinil" no servidor.
+
+Depois de publicar, abrir e confirmar:
+  https://comprodiscosvinil.pt/  e  /style.css  e  /robots.txt  e  /sitemap.xml  e  /favicon.ico
+Atualizar com Ctrl+F5.
+
+Verificações feitas aos ficheiros: títulos e canonical únicos nas 16 páginas, um H1 por
+página, ligações locais, JSON-LD, sitemap, sintaxe JavaScript. Não houve publicação nem teste
+visual em navegador, rastreio real ou medição de velocidade.
